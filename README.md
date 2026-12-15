@@ -2,95 +2,105 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/jv2tra-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/jv2tra-light.svg">
-    <img alt="Jai Logo" src="./assets/jv2tra-light.svg" width="120" height="120">
+    <img alt="Elvan Parthasarathy logo" src="./assets/jv2tra-light.svg" width="120" height="120">
   </picture>
-  
+
   <h1>Elvan Parthasarathy</h1>
-  <p><i>Official Name: Jaiprakash P</i></p>
-  <p>Final-year ECE student with full-stack development experience across React, TypeScript, and native Android (Kotlin).</p>
-  
+  <p><i>Jaiprakash P · எல்வன் பார்த்தசாரதி</i></p>
+  <p><strong>Electronics &amp; Communication Engineering · Software Development · Product Design</strong></p>
+  <p>Building applications, engineering tools and digital experiences across web, mobile and desktop.</p>
+
   <p>
-    <a href="mailto:Jaiprakashpartha@gmail.com"><img alt="contact-email" src="./assets/contact-email.svg" width="34" height="34" align="center"></a>
-    <a href="https://linkedin.com/in/jaiprakashpartha"><img alt="contact-linkedin" src="./assets/contact-linkedin.svg" width="34" height="34" align="center"></a>
-    <a href="https://github.com/elvanparthasarathy"><img alt="contact-github" src="./assets/contact-github.svg" width="34" height="34" align="center"></a>
-    <a href="https://jaiprakashpartha.vercel.app"><img alt="contact-globe" src="./assets/contact-globe.svg" width="34" height="34" align="center"></a>
+    <a href="mailto:Jaiprakashpartha@gmail.com"><img alt="Email" src="./assets/contact-email.svg" width="34" height="34" align="center"></a>
+    <a href="https://www.linkedin.com/in/ElvanParthasarathy/"><img alt="LinkedIn" src="./assets/contact-linkedin.svg" width="34" height="34" align="center"></a>
+    <a href="https://github.com/ElvanParthasarathy"><img alt="GitHub" src="./assets/contact-github.svg" width="34" height="34" align="center"></a>
+    <a href="https://elvanparthasarathy.vercel.app"><img alt="Personal website" src="./assets/contact-globe.svg" width="34" height="34" align="center"></a>
+  </p>
+
+  <p>
+    <a href="https://elvanparthasarathy.vercel.app">Website</a> ·
+    <a href="https://elvanparthasarathy.vercel.app/projects">Projects</a> ·
+    <a href="https://elvanparthasarathy.vercel.app/downloads">Downloads</a> ·
+    <a href="https://elvanparthasarathy.vercel.app/resume">Résumé</a>
   </p>
 </div>
 
-<br />
+## About
 
-## <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ph-user-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ph-user-light.svg">
-  <img alt="icon" src="./assets/ph-user-light.svg" width="24" height="24" align="center">
-</picture>&nbsp;About Me
+I am a final-year B.E. Electronics and Communication Engineering student at R.M.D. Engineering College (2023–2027), working at the intersection of electronics, software and design.
 
-> I am a final-year Electronics and Communication Engineering student interested in software development and application design. Through my academic and personal projects, I have built web and Android applications while gaining practical experience with modern development tools and technologies.
+My projects range from academic and business applications to reusable UI libraries, Tamil language tools, typography and embedded-system simulation. I enjoy turning practical problems into accessible, thoughtfully designed products, with particular attention to bilingual experiences and cross-platform usability.
+
+## Featured projects
+
+### Engineering & embedded systems
+
+| Project | Overview |
+| :--- | :--- |
+| [Jekel BMS](https://github.com/ElvanParthasarathy/JekelBMS) | Final-year team project exploring AI-assisted EV battery management, state estimation and thermal-risk monitoring. Includes a Windows engineering workbench, ESP32/QEMU simulation, Python models and embedded firmware. Physical hardware validation is in progress; AI is advisory only. |
+
+### Applications & platforms
+
+| Project | Overview |
+| :--- | :--- |
+| [Neram](https://github.com/ElvanParthasarathy/Neram) | Academic management platform with a React student portal, native Kotlin Android app, Firebase synchronization and an administrative dashboard. Includes schedules, notes and OCR-assisted calendar processing. Previously published on Google Play; first prize in the intra-college mini-project competition. |
+| [Udukkai](https://elvanparthasarathy.vercel.app/downloads) | Bilingual billing and ledger applications for silk textile trading and yarn-processing job work, built with Kotlin Multiplatform and Compose. Android apps with Windows support in development. Source repository is private. |
+| [Nammil](https://github.com/ElvanParthasarathy/Nammil) | Independent Windows companion for WhatsApp with isolated account sessions, media organization and desktop notifications. Built with Electron, React and TypeScript. |
+| [Elvan Gallery](https://github.com/ElvanParthasarathy/ElvanGallery) | Native Android photo and video gallery with albums, search, editing tools and a private safe, built with Kotlin and Jetpack Compose. |
+| [ElvanTV Home](https://github.com/ElvanParthasarathy/ElvanTV-Home) | Lightweight, ad-free Android TV and Google TV launcher with remote-friendly navigation and ambient focus effects. |
+| [Elvan Portfolio OS](https://github.com/ElvanParthasarathy/ElvanPortfolioOs) | Interactive browser-based operating-system experience with desktop window management and a distinct mobile interface. |
+| [Personal website](https://elvanparthasarathy.vercel.app) | Unified home for my engineering work, applications, Tamil and English writings, creative work and interactive tools. |
+
+### Design systems, typography & language technology
+
+| Project | Overview |
+| :--- | :--- |
+| [Elvan UI](https://github.com/ElvanParthasarathy/ElvanUI) | Reusable design system for Compose Multiplatform and web applications, with shared typography, navigation, theme tokens, components and motion. |
+| [Elvan Sans](https://github.com/ElvanParthasarathy/ElvanSans) | Open Font License typeface family derived from existing open-source fonts, with coordinated Tamil and Latin typography and multiple weights and optical sizes. |
+| [Elvan Transliterator](https://github.com/ElvanParthasarathy/ElvanNavilTransliterator) | Interactive bidirectional Tamil–Latin transliteration tool with configurable phonetic rules and live conversion. |
+| [Elvan Piano](https://github.com/ElvanParthasarathy/ElvanPiano) | Browser-based multi-octave piano and Web Audio synthesizer with keyboard mapping and instrument playback. |
+
+### Other projects & experiments
+
+| Project | Overview |
+| :--- | :--- |
+| [SAAR](https://github.com/ElvanParthasarathy/ElvanSaar) | Early-stage research prototype exploring an Android application runtime for Windows using Rust, C, C++ and Java. |
+| [Suzhali](https://github.com/ElvanParthasarathy/Suzhali) | Native Android prototype for pickup scheduling, reporting and request tracking. |
+| [Kalloori](https://github.com/ElvanParthasarathy/Kalloori) | Unofficial college website study, structural archive and information architecture research. |
+| [RMD Portal](https://github.com/ElvanParthasarathy/RMD) | Unofficial college portal experiment with a React frontend and an Express-based data retrieval backend. |
+| [Jeswanth Portfolio](https://github.com/ElvanParthasarathy/JeswanthPortfolio) | Multilingual filmmaker portfolio built with Astro, Tailwind CSS and GSAP. |
+
+[Explore all public repositories](https://github.com/ElvanParthasarathy?tab=repositories)
+
+## Technical skills
+
+| Area | Technologies & interests |
+| :--- | :--- |
+| Web development | React, TypeScript, JavaScript, HTML, CSS, Vite, Astro, Node.js, Express |
+| Mobile & desktop | Kotlin, Jetpack Compose, Kotlin Multiplatform, Compose Multiplatform, Electron, Android SDK |
+| Data & deployment | Firebase, Supabase, SQL, Git, GitHub, Vercel |
+| Electronics & embedded systems | ESP32, Arduino-based firmware, sensors, IoT, digital electronics, computer networks |
+| Engineering & applied AI | Python, QEMU, battery-system modelling, state estimation, machine-learning-assisted monitoring |
+| Design & localization | UI/UX, design systems, typography, Tamil–English interfaces, accessibility |
+| Additional exploration | Java, C/C++, C#/.NET and Rust |
+
+## Achievements & presentations
+
+- **Intra-college Mini Project Competition — First Prize:** Neram academic management platform.
+- **COULOMB 2025 — Second Prize:** Paper presentation on piezoelectric material-based instant charging for electric vehicles.
+- **KalaQuest, IIT Madras — Finalist:** Business pitch on preserving endangered Indian crafts.
+- **ARTC-23 National Conference:** Paper presentation on electric vehicles and sustainable transportation.
+
+## Currently exploring
+
+- Embedded intelligence and battery management through Jekel BMS.
+- Shared cross-platform design components through Elvan UI.
+- Tamil language technology, typography and bilingual software.
+- Practical Android, Windows and web products with simpler user experiences.
 
 ---
 
-## <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ph-wrench-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ph-wrench-light.svg">
-  <img alt="icon" src="./assets/ph-wrench-light.svg" width="24" height="24" align="center">
-</picture>&nbsp;Technical Skills
-
-*   **Languages & Frameworks:** HTML, CSS, React, TypeScript, Java (Basics), C++ (Basics), Python (Basics)
-
-*   **Databases & DevOps:** NoSQL Database, SQL, Git, GitHub, Vercel
-
-*   **Networking & Professional:** Computer Networks, Internet of Things (IoT), Digital Electronics, Sensors & Actuators, UI/UX Design, Technical Writing, Team Collaboration
-
----
-
-## <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ph-rocket-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ph-rocket-light.svg">
-  <img alt="icon" src="./assets/ph-rocket-light.svg" width="24" height="24" align="center">
-</picture>&nbsp;Featured Projects
-
-### 1. [Neram — Full-Stack Academic Management System](https://github.com/elvanparthasarathy/neram)
-*Designed and built a multi-platform academic management system with a React web app, Android app, and role-based admin dashboard.*
-
-*   Implemented authentication, role-based access control (RBAC), real-time NoSQL synchronization, and academic content management.
-
-*   Developed Elvan Agazhi, an OCR-assisted workflow that converts academic calendar PDFs into structured digital records. 
-
-*   Deployed the web application on Vercel, with the Android application published on Google Play.
-
-*   **Tech Stack:** React • JavaScript • Kotlin • NoSQL Database • Git • Vercel
-
-### 2. [Elvan Portfolio OS — Interactive Operating System Portfolio](https://github.com/elvanparthasarathy/ElvanPortfolioOs)
-*Designed and built an operating system-inspired portfolio with independent Desktop and Mobile experiences.*
-
-*   Developed a custom window management system with draggable, resizable, minimize/maximize windows, and dynamic taskbar interactions.
-
-*   Integrated projects, certifications, documents, and utilities into a unified interactive workspace.
-
-*   **Tech Stack:** React • TypeScript • Git • Vercel • NoSQL Database
-
-### 3. [Elvan Navil — Multilingual Digital Publishing & CMS](https://github.com/elvanparthasarathy/elvan-navil)
-*Designed a multilingual digital publishing platform with a bilingual (Tamil/English) user interface and integrated Content Management System (CMS).*
-
-*   Built a modular content management architecture supporting rich-text editing, real-time synchronization, and dynamic routing.
-
-*   **Tech Stack:** React • TypeScript • NoSQL Database • Git • Vercel
-
----
-
-## <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ph-trophy-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ph-trophy-light.svg">
-  <img alt="icon" src="./assets/ph-trophy-light.svg" width="24" height="24" align="center">
-</picture>&nbsp;Achievements & Presentations
-
-*   **COULOMB 2025 (2nd Prize):** Paper Presentation on Piezoelectric Material-Based Instant Charging System for EVs.
-
-*   **KalaQuest, IIT Madras:** Finalist; Business Pitch on Preserving Endangered Indian Crafts.
-
-*   **ARTC-23 National Conference:** Paper Presentation on Electric Vehicles: Pioneering a World of Sustainable Transportation.
-
-<br />
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=elvanparthasarathy&color=blue" alt="Profile Views" />
+  <p><a href="https://elvanparthasarathy.vercel.app">elvanparthasarathy.vercel.app</a></p>
+  <sub>Elvan Parthasarathy · Engineering, software and creative work.</sub>
 </div>
