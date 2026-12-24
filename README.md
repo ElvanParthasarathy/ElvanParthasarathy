@@ -58,6 +58,7 @@ My projects range from academic and business applications to reusable UI librari
 | :--- | :--- |
 | [Elvan UI](https://github.com/ElvanParthasarathy/ElvanUI) | Reusable design system for Compose Multiplatform and web applications, with shared typography, navigation, theme tokens, components and motion. |
 | [Elvan Sans](https://github.com/ElvanParthasarathy/ElvanSans) | Open Font License typeface family derived from existing open-source fonts, with coordinated Tamil and Latin typography and multiple weights and optical sizes. |
+| [Elvan Tamil Font Pack](https://github.com/ElvanParthasarathy/ElvanTamilFontPack) | One-click portable Windows visual app and local OpenType TTC patcher that upgrades default `Nirmala UI` Tamil to open-source **Mukta Malar** (SIL OFL 1.1), with interactive HTML before/after compare and instant revert. |
 | [Elvan Transliterator](https://github.com/ElvanParthasarathy/ElvanNavilTransliterator) | Interactive bidirectional Tamil–Latin transliteration tool with configurable phonetic rules and live conversion. |
 | [Elvan Piano](https://github.com/ElvanParthasarathy/ElvanPiano) | Browser-based multi-octave piano and Web Audio synthesizer with keyboard mapping and instrument playback. |
 
